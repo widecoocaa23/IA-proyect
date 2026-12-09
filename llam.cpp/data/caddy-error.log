@@ -1,0 +1,11 @@
+{"level":"info","ts":1791030160.3755717,"msg":"maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined"}
+{"level":"info","ts":1791030160.377664,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":61762115174,"previous":9223372036854775807}
+{"level":"info","ts":1791030160.3813763,"msg":"using config from file","file":"G:\\Proyecto IA\\llam.cpp\\Caddyfile"}
+{"level":"info","ts":1791030160.3840594,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"warn","ts":1791030160.3861313,"logger":"admin","msg":"admin endpoint disabled"}
+{"level":"info","ts":1791030160.3892534,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x2d9a2e174380"}
+{"level":"info","ts":1791030160.3903208,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
+{"level":"info","ts":1791030160.3918743,"logger":"http.auto_https","msg":"enabling automatic HTTP->HTTPS redirects","server_name":"srv0"}
+{"level":"info","ts":1791030160.3939817,"logger":"http","msg":"servers shutting down with eternal grace period"}
+{"level":"info","ts":1791030160.3939817,"logger":"tls.cache.maintenance","msg":"stopped background certificate maintenance","cache":"0x2d9a2e174380"}
+{"level":"error","ts":1791030160.3939817,"msg":"loading initial config: loading new config: http app module: start: listening on :443: listen tcp :443: bind: Solo se permite un uso de cada dirección de socket (protocolo/dirección de red/puerto)"}

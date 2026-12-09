@@ -1,0 +1,8 @@
+{"level":"info","ts":1791030159.853181,"msg":"using config from file","file":"G:\\Proyecto IA\\llam.cpp\\Caddyfile"}
+{"level":"info","ts":1791030159.8537023,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"info","ts":1791030159.8542593,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x159b53fe700"}
+{"level":"info","ts":1791030159.8547757,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
+{"level":"info","ts":1791030159.8552933,"logger":"http.auto_https","msg":"enabling automatic HTTP->HTTPS redirects","server_name":"srv0"}
+{"level":"info","ts":1791030159.8552933,"logger":"tls.cache.maintenance","msg":"stopped background certificate maintenance","cache":"0x159b53fe700"}
+{"level":"info","ts":1791030159.8552933,"logger":"http","msg":"servers shutting down with eternal grace period"}
+Valid configuration

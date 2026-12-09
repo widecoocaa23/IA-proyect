@@ -1,0 +1,19 @@
+{"level":"info","ts":1791040610.9742262,"msg":"maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined"}
+{"level":"info","ts":1791040610.9767282,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":61762115174,"previous":9223372036854775807}
+{"level":"info","ts":1791040610.978726,"msg":"using config from file","file":"G:\\Proyecto IA\\Web administracion\\Caddyfile"}
+{"level":"info","ts":1791040610.9812264,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"warn","ts":1791040610.9837282,"logger":"admin","msg":"admin endpoint disabled"}
+{"level":"info","ts":1791040610.9862258,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x1f3eccc64380"}
+{"level":"info","ts":1791040610.9877274,"logger":"http.auto_https","msg":"server is listening only on the HTTPS port but has no TLS connection policies; adding one to enable TLS","server_name":"srv0","https_port":443}
+{"level":"info","ts":1791040610.9892256,"logger":"http.auto_https","msg":"enabling automatic HTTP->HTTPS redirects","server_name":"srv0"}
+{"level":"info","ts":1791040610.992226,"logger":"http","msg":"enabling HTTP/3 listener","addr":":443"}
+{"level":"info","ts":1791040610.992226,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
+{"level":"warn","ts":1791040610.9927282,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"warn","ts":1791040610.9927282,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"info","ts":1791040610.9927282,"logger":"http.log","msg":"server running","name":"remaining_auto_https_redirects","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1791040610.993226,"logger":"http","msg":"enabling automatic TLS certificate management","domains":["llama.homelab.home.arpa","homelab.home.arpa"]}
+{"level":"info","ts":1791040610.993226,"logger":"pki.ca.local","msg":"root certificate trust store installation disabled; unconfigured clients may show warnings","path":"storage:pki/authorities/local/root.crt"}
+{"level":"info","ts":1791040610.9942262,"msg":"autosaved config (load with --resume flag)","file":"C:\\Users\\Alejandro\\AppData\\Roaming\\Caddy\\autosave.json"}
+{"level":"info","ts":1791040610.9942262,"msg":"serving initial configuration"}
+{"level":"info","ts":1791040610.9962265,"logger":"tls","msg":"storage cleaning happened too recently; skipping for now","storage":"FileStorage:C:\\Users\\Alejandro\\AppData\\Roaming\\Caddy","instance":"2b97f837-c30a-492e-9c4c-c7443cdc08e9","try_again":1791127010.9962265,"try_again_in":86400}
+{"level":"info","ts":1791040610.99673,"logger":"tls","msg":"finished cleaning storage units"}
