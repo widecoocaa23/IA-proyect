@@ -31,13 +31,3 @@ No respetar las licencias o los derechos de autor puede provocar:
 Antes de publicar, vender, ofrecer como servicio o redistribuir este proyecto se debe revisar cada licencia incluida, conservar sus avisos, comprobar las condiciones de cada modelo y obtener autorizacion para escanear redes ajenas. Para una distribucion comercial o una duda concreta, se recomienda una revision legal profesional.
 
 Para conocer la arquitectura, los servicios y los comandos del proyecto, consulta [PROYECTO_AI.md](PROYECTO_AI.md).
-
-
-
-MCP TOKEN:
-
-github: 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
-
-CONTEX7: ctx7sk-519554c3-994a-4bc6-b2a5-45f4d75bef2e
-
-hugginface: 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
